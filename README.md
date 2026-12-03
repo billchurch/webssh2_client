@@ -1,9 +1,16 @@
 # WebSSH2 Client - Web SSH Client
 
-[![CI](https://github.com/billchurch/webssh2_client/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/billchurch/webssh2_client/actions/workflows/ci.yml)
-[![Release](https://github.com/billchurch/webssh2_client/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/billchurch/webssh2_client/actions/workflows/release.yml)
+> [!IMPORTANT]
+> **This repository is archived.** The WebSSH2 browser client is now part of
+> [billchurch/webssh2](https://github.com/billchurch/webssh2), in its `client/`
+> folder, and ships inside the webssh2 server's GitHub releases and Docker
+> images. The `webssh2_client` npm package is deprecated and gets no further
+> releases. Open issues and pull requests on
+> [billchurch/webssh2](https://github.com/billchurch/webssh2/issues).
 
-![Orthrus Mascot](https://github.com/billchurch/webssh2/raw/main/DOCS/images/orthrus2.png)
+[![CI](https://github.com/billchurch/webssh2_client/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/billchurch/webssh2_client/actions/workflows/ci.yml)
+
+![Orthrus Mascot](https://github.com/billchurch/webssh2/raw/main/docs/images/orthrus2.png)
 
 WebSSH2 Client is an HTML5 web-based terminal emulator and SSH client component. It uses WebSockets to communicate with a WebSSH2 server, which in turn uses SSH2 to connect to SSH servers.
 
