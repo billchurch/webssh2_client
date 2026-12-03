@@ -1,5 +1,13 @@
 # WebSSH2 Client - Web SSH Client
 
+> [!IMPORTANT]
+> **This repository is archived.** The WebSSH2 browser client is now part of
+> [billchurch/webssh2](https://github.com/billchurch/webssh2), in its `client/`
+> folder, and ships inside the webssh2 server's GitHub releases and Docker
+> images. The `webssh2_client` npm package is deprecated and gets no further
+> releases. Open issues and pull requests on
+> [billchurch/webssh2](https://github.com/billchurch/webssh2/issues).
+
 [![CI](https://github.com/billchurch/webssh2_client/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/billchurch/webssh2_client/actions/workflows/ci.yml)
 [![Release](https://github.com/billchurch/webssh2_client/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/billchurch/webssh2_client/actions/workflows/release.yml)
 
